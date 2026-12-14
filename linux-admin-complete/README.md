@@ -45,8 +45,8 @@ A comprehensive, interactive tutorial for learning Linux system administration f
 
 ## How to Use
 
-1. **Open `tutorial.html`** in your web browser
-2. **Start with the introduction** to understand core concepts
+1. **Open `index.html`** in your web browser. It forwards to the English version (`en/index.html`); the Arabic version is in `ar/`
+2. **Start with Basic Commands & Navigation** to understand core concepts
 3. **Use the interactive terminal** to practice commands
 4. **Follow the guided exercises** for each topic
 5. **Refer to command reference** when needed
@@ -55,13 +55,31 @@ A comprehensive, interactive tutorial for learning Linux system administration f
 
 ```
 linux-admin-complete/
-├── tutorial.html          Main interactive tutorial
+├── index.html                  Entry page, forwards to en/index.html
+├── en/                         English pages
+│   ├── index.html              Tutorial home
+│   ├── basic-commands.html     Basic commands & navigation
+│   ├── file-system.html        File system management
+│   ├── user-management.html    User & permission management
+│   ├── system-admin.html       System administration
+│   ├── interactive-terminal.html   Browser terminal simulator
+│   └── test-page.html          Translation (i18n) test page
+├── ar/                         Arabic pages (same set as en/)
 ├── css/
-│   ├── tailwind.min.css   Styling framework
-│   └── xterm.css          Terminal emulator styles
-├── js/                    JavaScript functionality
-├── setup_project.py       Project setup utility
-└── README.md              This file
+│   ├── style.css               Site styles
+│   ├── tailwind.min.css        Tailwind CSS
+│   ├── xterm.css               Terminal emulator styles
+│   └── *.js                    Page widgets: cheat sheet, mind map, shortcuts,
+│                               language switcher, theme, terminal modal
+├── js/
+│   ├── xterm.js, xterm-addon-fit.js   Terminal emulator (xterm.js)
+│   ├── shellParser.js, commandRegistry.js, ...   Simulated shell: parsing,
+│   │                           history, job control, users, environment,
+│   │                           a persistent in-browser file system
+│   └── commands/               One file per simulated command (50 commands)
+├── robots.txt
+├── sitemap.xml
+└── README.md                   This file
 ```
 
 ## Key Command Categories
@@ -146,11 +164,6 @@ This tutorial prepares you for:
 - DevOps workflows
 - Cloud infrastructure management
 - Embedded systems development
-
-## Support Files
-
-- **setup_project.py** - Utility to set up project structure
-- **setup_modular_project.py** - Advanced setup with modular structure
 
 ## Back to Interactive Tutorials
 
