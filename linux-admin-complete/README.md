@@ -62,8 +62,7 @@ linux-admin-complete/
 │   ├── file-system.html        File system management
 │   ├── user-management.html    User & permission management
 │   ├── system-admin.html       System administration
-│   ├── interactive-terminal.html   Browser terminal simulator
-│   └── test-page.html          Translation (i18n) test page
+│   └── interactive-terminal.html   Browser terminal simulator
 ├── ar/                         Arabic pages (same set as en/)
 ├── css/
 │   ├── style.css               Site styles
