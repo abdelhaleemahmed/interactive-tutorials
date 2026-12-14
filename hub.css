@@ -37,3 +37,8 @@
 }
 
 .section h2.more-title.more-first { margin-top: 0; }
+
+/* emoji bullets */
+.points.icons li { padding-left: 28px; }
+.points.icons li::before { display: none; }
+.points .ic { position: absolute; left: 0; top: 0; width: 20px; text-align: center; font-size: 15px; }
