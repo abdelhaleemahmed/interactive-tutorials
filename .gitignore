@@ -37,3 +37,9 @@ Thumbs.db
 *.sublime-project
 *.sublime-workspace
 linux-environment/assets/downloads/*.tar.gz
+
+# Python virtual environments
+.venv/
+venv/
+ltut/
+pyvenv.cfg

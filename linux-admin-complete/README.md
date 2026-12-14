@@ -60,7 +60,6 @@ linux-admin-complete/
 │   ├── tailwind.min.css   Styling framework
 │   └── xterm.css          Terminal emulator styles
 ├── js/                    JavaScript functionality
-├── ltut/                  Tutorial data and examples
 ├── setup_project.py       Project setup utility
 └── README.md              This file
 ```
@@ -152,7 +151,6 @@ This tutorial prepares you for:
 
 - **setup_project.py** - Utility to set up project structure
 - **setup_modular_project.py** - Advanced setup with modular structure
-- **ltut/** - Tutorial data and example files
 
 ## Back to Interactive Tutorials
 
